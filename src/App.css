@@ -1,0 +1,72 @@
+#root {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2rem;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 3rem;
+}
+
+input {
+    padding: 12px;
+    width: 280px;
+    max-width: 90%;
+    border-radius: 8px;
+    border: 1px solid #555;
+    font-size: 16px;
+    margin: 10px;
+}
+
+button {
+    background-color: #e50914;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #b20710;
+}
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.movie-card {
+    background-color: #242424;
+    border-radius: 12px;
+    padding: 15px;
+    transition: transform 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-5px);
+}
+
+.movie-card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.movie-card h3 {
+    color: white;
+    font-size: 18px;
+    margin: 12px 0;
+}
+
+.movie-card p {
+    color: #bbbbbb;
+    font-size: 14px;
+    margin: 5px 0;
+}
